@@ -1,0 +1,14 @@
+Card: T-02
+Title: Approve/Reject Restaurant Registration
+
+User Story:
+As an admin,
+I want to approve or reject restaurant registration requests,
+So that only verified restaurants appear on the QuickBite platform.
+
+Acceptance Criteria:
+1. Admin can see a list of pending restaurant registration requests.
+2. Admin can view the details of each request.
+3. Admin can approve a request, and the restaurant becomes active on the platform.
+4. Admin can reject a request and enter a reason.
+5. The restaurant is notified of the approval or rejection.
