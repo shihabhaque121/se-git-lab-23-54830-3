@@ -1,0 +1,14 @@
+Card: T-01
+Title: Admin Secure Login
+
+User Story:
+As an admin,
+I want to log in with my username and password,
+So that only authorized admins can access the management dashboard.
+
+Acceptance Criteria:
+1. Admin can log in with a valid username and password.
+2. An error message is shown for invalid credentials.
+3. Admin is redirected to the dashboard after a successful login.
+4. The password is hidden while typing.
+5. The account is temporarily locked after 5 failed login attempts.
